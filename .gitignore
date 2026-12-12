@@ -127,3 +127,8 @@ venv.bak/
 # mypy
 .mypy_cache/
 
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.gradio/
